@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Translate",
+  "description": "AI-powered translator for Thai, English, Simplified Chinese, Japanese, and Korean with voice, image OCR, conversation mode, and smart dictionary.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
